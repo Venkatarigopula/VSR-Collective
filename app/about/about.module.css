@@ -1,0 +1,124 @@
+.story {
+  display: grid;
+  gap: clamp(40px, 6vw, 88px);
+  padding-block: clamp(30px, 5vw, 80px);
+}
+.chapter {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+}
+.chapter h1 {
+  font-size: clamp(42px, 4.55vw, 76px);
+  letter-spacing: -0.028em;
+  margin: 20px 0 25px;
+}
+.chapter p,
+.updates p {
+  font-size: clamp(15px, 1.15vw, 18px);
+  max-width: 55ch;
+}
+.chapter h2 {
+  text-align: left;
+  margin: 16px 0;
+}
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #86541d;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 500;
+}
+.kicker:before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: #b99155;
+}
+.pair {
+  position: relative;
+  padding: 0 13% 10% 0;
+}
+.pair img,
+.fabric img {
+  border-radius: 18px;
+  object-fit: cover;
+}
+.pair img:first-child {
+  width: 100%;
+  aspect-ratio: 1/1.05;
+}
+.pair img:last-child {
+  position: absolute;
+  width: 42%;
+  bottom: 0;
+  right: 0;
+  border: 7px solid var(--paper);
+  box-shadow: 0 12px 32px #502a1a1c;
+}
+.fabric {
+  position: relative;
+  aspect-ratio: 1.38;
+}
+.fabric img {
+  object-position: 93% center;
+}
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--wine);
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #b99155;
+}
+.updates {
+  text-align: center;
+  background: #f7ecda;
+  border: 1px solid #ebdbc3;
+  border-radius: 20px;
+  padding: clamp(26px, 4vw, 64px) 20px;
+}
+.updates h2 {
+  margin: 14px 0;
+}
+.updates p {
+  margin: 14px auto 24px;
+}
+.updates > svg {
+  color: #996828;
+  margin: auto;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+@media (max-width: 800px) {
+  .chapter {
+    grid-template-columns: 100%;
+    gap: 26px;
+  }
+  .pair {
+    max-width: 470px;
+    margin: auto;
+  }
+  .fabric {
+    grid-row: 1;
+    aspect-ratio: 1.65;
+  }
+  .chapter h1 {
+    font-size: clamp(37px, 9vw, 54px);
+  }
+  .kicker {
+    font-size: 11px;
+  }
+  .chapter p {
+    max-width: none;
+  }
+}

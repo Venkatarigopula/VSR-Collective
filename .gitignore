@@ -1,0 +1,12 @@
+.runtime/
+node.zip
+node_modules/
+.next/
+.env*
+!.env.example
+.vercel/
+*.log
+*.tsbuildinfo
+*.png
+next-env.d.ts
+.netlify/

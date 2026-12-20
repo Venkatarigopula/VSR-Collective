@@ -1,0 +1,8 @@
+.runtime
+node.zip
+.next
+node_modules
+.env*
+*.log
+*.png
+**/*.tsbuildinfo

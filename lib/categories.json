@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "name": "Jewellery",
+    "description": "Intricate accents for every occasion",
+    "slug": "jewellery",
+    "image": "/0.webp",
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Bangles"
+      },
+      {
+        "id": 2,
+        "name": "Necklaces"
+      },
+      {
+        "id": 3,
+        "name": "Earrings"
+      },
+      {
+        "id": 4,
+        "name": "Chains"
+      },
+      {
+        "id": 5,
+        "name": "Rings"
+      },
+      {
+        "id": 6,
+        "name": "Bracelets"
+      },
+      {
+        "id": 7,
+        "name": "Anklets"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sarees",
+    "description": "Rich silks and timeless drapes",
+    "slug": "sarees",
+    "image": "/1.webp",
+    "subcategories": [
+      {
+        "id": 11,
+        "name": "Silk Sarees"
+      },
+      {
+        "id": 12,
+        "name": "Cotton Sarees"
+      },
+      {
+        "id": 13,
+        "name": "Designer Sarees"
+      },
+      {
+        "id": 14,
+        "name": "Traditional Sarees"
+      },
+      {
+        "id": 15,
+        "name": "Party Wear Sarees"
+      },
+      {
+        "id": 99,
+        "name": "Premium Handloom Sarees"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dresses",
+    "description": "Graceful silhouettes for day and night",
+    "slug": "dresses",
+    "image": "/2.webp",
+    "subcategories": [
+      {
+        "id": 21,
+        "name": "Kurtis"
+      },
+      {
+        "id": 22,
+        "name": "Casual Dresses"
+      },
+      {
+        "id": 23,
+        "name": "Party Wear"
+      },
+      {
+        "id": 24,
+        "name": "Traditional Wear"
+      },
+      {
+        "id": 25,
+        "name": "Designer Dresses"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "1 Gram Gold Jewellery",
+    "description": "Warm gold finishes and delicate details",
+    "slug": "1-gram-gold-jewellery",
+    "image": "/3.webp",
+    "subcategories": [
+      {
+        "id": 31,
+        "name": "Gold Bangles"
+      },
+      {
+        "id": 32,
+        "name": "Gold Necklaces"
+      },
+      {
+        "id": 33,
+        "name": "Gold Earrings"
+      },
+      {
+        "id": 34,
+        "name": "Gold Chains"
+      },
+      {
+        "id": 35,
+        "name": "Gold Rings"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "German Silver",
+    "description": "Sculpted silver tones and vintage motifs",
+    "slug": "german-silver",
+    "image": "/4.webp",
+    "subcategories": [
+      {
+        "id": 41,
+        "name": "Necklaces"
+      },
+      {
+        "id": 42,
+        "name": "Anklets"
+      },
+      {
+        "id": 43,
+        "name": "Earrings"
+      },
+      {
+        "id": 44,
+        "name": "Bracelets"
+      },
+      {
+        "id": 45,
+        "name": "Decorative Items"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Home & Devotional",
+    "description": "Thoughtful pieces for sacred spaces",
+    "slug": "home-devotional",
+    "image": "/5.webp",
+    "subcategories": [
+      {
+        "id": 51,
+        "name": "Temple Items"
+      },
+      {
+        "id": 52,
+        "name": "Pooja Items"
+      },
+      {
+        "id": 53,
+        "name": "God Idols"
+      },
+      {
+        "id": 54,
+        "name": "Decorative Diyas"
+      },
+      {
+        "id": 55,
+        "name": "Home Decoration"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Fancy Collection",
+    "description": "Playful touches and little gifts",
+    "slug": "fancy-collection",
+    "image": "/6.webp",
+    "subcategories": [
+      {
+        "id": 61,
+        "name": "Hair Accessories"
+      },
+      {
+        "id": 62,
+        "name": "Fancy Jewellery"
+      },
+      {
+        "id": 63,
+        "name": "Fashion Accessories"
+      },
+      {
+        "id": 64,
+        "name": "Gift Items"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Casual Collection",
+    "description": "Easy favourites for everyday wear",
+    "slug": "casual-collection",
+    "image": "/7.webp",
+    "subcategories": [
+      {
+        "id": 71,
+        "name": "Daily Wear Jewellery"
+      },
+      {
+        "id": 72,
+        "name": "Casual Accessories"
+      },
+      {
+        "id": 73,
+        "name": "Daily Wear Collections"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Luxe Collection",
+    "description": "Statement pieces for celebrations",
+    "slug": "luxe-collection",
+    "image": "/8.webp",
+    "subcategories": [
+      {
+        "id": 81,
+        "name": "Premium Jewellery"
+      },
+      {
+        "id": 82,
+        "name": "Luxury Collections"
+      },
+      {
+        "id": 83,
+        "name": "Premium Sarees"
+      },
+      {
+        "id": 84,
+        "name": "Special Collections"
+      }
+    ]
+  }
+]
